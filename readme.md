@@ -246,13 +246,13 @@ Ich möchte ein eigenes kleines Projekt auf GitHub hochladen und ein gutes READM
 - Wie man ein PAP erstellt
 - Ablauf
 
-- ## LS8
+## LS8
 
-## Konzepte das ich gelernt habe
+# Konzepte das ich gelernt habe
 * **Zählergesteuerte Schleifen (`for`):** Du benutzt das wenn du genau weisst wie oft etwas wiederholt werden muss
 * **Bedingungsgesteuerte Schleifen** ('while/do'): Gut für Wiederholungen, wenn du nicht genau weisst, wie viele es hat.
 
-## Wichtige Erkenntnisse & Bug-Fix
+# Wichtige Erkenntnisse & Bug-Fix
 * **Fehler** Du musst ein bisschen aufpassen mit < und <=. Bei i < menge wird der letzte Schritt vergessen.
 * **Tests machen:** Man sollte immer mit Grenz- und Normalfällen testen (zbp: 0, 1 und 4)
 
